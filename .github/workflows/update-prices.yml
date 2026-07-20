@@ -3,6 +3,7 @@ name: Aktualizace cen Pokémon
 on:
   workflow_dispatch:
   schedule:
+    # 06:00 a 18:00 českého letního času; v zimě poběží v 05:00 a 17:00.
     - cron: "0 4,16 * * *"
 
 permissions:
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   update-prices:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
 
     steps:
       - name: Stažení repozitáře
@@ -30,7 +31,7 @@ jobs:
       - name: Instalace knihoven
         run: pip install -r scraper/requirements.txt
 
-      - name: Kontrola cen
+      - name: Kontrola všech obchodů a všech stran
         run: python -u scraper/update_prices.py
 
       - name: Uložení aktuálních dat
@@ -41,7 +42,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Žádná změna."
           else
-            git commit -m "Automatická aktualizace cen"
+            git commit -m "Automatická aktualizace všech cen"
             git pull --rebase
             git push
           fi
