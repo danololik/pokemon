@@ -1,316 +1,351 @@
 #!/usr/bin/env python3
-"""Aktualizuje pouze aktuální nabídky Veselého draka v data/products.json."""
-
 from __future__ import annotations
 
+import concurrent.futures
+import gzip
 import json
 import re
-import time
 import unicodedata
+import xml.etree.ElementTree as ET
 from datetime import datetime
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
 
-BASE_URL = "https://www.vesely-drak.cz"
-DATA_FILE = Path("data/products.json")
-SHOP_ID = "vesely-drak"
+from shops import SHOPS
 
-CATEGORY_URLS = (
-    f"{BASE_URL}/produkty/boostery/",
-    f"{BASE_URL}/produkty/booster-boxy/",
-    f"{BASE_URL}/produkty/pokemon-elite-trainer-box/",
-)
+DATA_FILE = Path("data/products.json")
+TIMEOUT = 15
+MAX_SITEMAPS = 25
+MAX_PRODUCTS = 250
+WORKERS = 8
 
 HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (compatible; PokemonPriceTracker/1.0; "
-        "+https://github.com/danololik/pokemon)"
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 Chrome/131 Safari/537.36"
     ),
     "Accept-Language": "cs-CZ,cs;q=0.9,en;q=0.8",
 }
 
-# Hodnoty z pole „Edice“ na Veselém drakovi -> názvy v products.json.
-EDITION_ALIASES = {
+ALIASES = {
     "30th celebration": "30th Celebration",
-    "me5 pitch black": "Mega Evolution—Pitch Black",
     "pitch black": "Mega Evolution—Pitch Black",
-    "me4 chaos rising": "Mega Evolution—Chaos Rising",
     "chaos rising": "Mega Evolution—Chaos Rising",
-    "me3 perfect order": "Mega Evolution—Perfect Order",
     "perfect order": "Mega Evolution—Perfect Order",
-    "me25 ascended heroes": "Mega Evolution—Ascended Heroes",
     "ascended heroes": "Mega Evolution—Ascended Heroes",
-    "me2 phantasmal flames": "Mega Evolution—Phantasmal Flames",
     "phantasmal flames": "Mega Evolution—Phantasmal Flames",
-    "me1 mega evolution": "Mega Evolution",
     "mega evolution": "Mega Evolution",
-    "sv105 black bolt and white flare": None,  # rozhodne název produktu
     "black bolt": "Scarlet & Violet—Black Bolt",
     "white flare": "Scarlet & Violet—White Flare",
-    "sv10 destined rivals": "Scarlet & Violet—Destined Rivals",
     "destined rivals": "Scarlet & Violet—Destined Rivals",
-    "sv9 journey together": "Scarlet & Violet—Journey Together",
     "journey together": "Scarlet & Violet—Journey Together",
-    "sv85 prismatic evolution": "Scarlet & Violet—Prismatic Evolutions",
-    "prismatic evolution": "Scarlet & Violet—Prismatic Evolutions",
     "prismatic evolutions": "Scarlet & Violet—Prismatic Evolutions",
-    "sv8 surging sparks": "Scarlet & Violet—Surging Sparks",
+    "prismatic evolution": "Scarlet & Violet—Prismatic Evolutions",
     "surging sparks": "Scarlet & Violet—Surging Sparks",
-    "sv7 stellar crown": "Scarlet & Violet—Stellar Crown",
     "stellar crown": "Scarlet & Violet—Stellar Crown",
-    "sv65 shrouded fable": "Scarlet & Violet—Shrouded Fable",
     "shrouded fable": "Scarlet & Violet—Shrouded Fable",
-    "sv6 twilight masquerade": "Scarlet & Violet—Twilight Masquerade",
     "twilight masquerade": "Scarlet & Violet—Twilight Masquerade",
-    "sv5 temporal forces": "Scarlet & Violet—Temporal Forces",
     "temporal forces": "Scarlet & Violet—Temporal Forces",
-    "sv45 paldean fates": "Scarlet & Violet—Paldean Fates",
     "paldean fates": "Scarlet & Violet—Paldean Fates",
-    "sv4 paradox rift": "Scarlet & Violet—Paradox Rift",
     "paradox rift": "Scarlet & Violet—Paradox Rift",
-    "sv35 pokemon 151": "Scarlet & Violet—151",
     "pokemon 151": "Scarlet & Violet—151",
     "scarlet violet 151": "Scarlet & Violet—151",
-    "sv3 obsidian flames": "Scarlet & Violet—Obsidian Flames",
     "obsidian flames": "Scarlet & Violet—Obsidian Flames",
-    "sv2 paldea evolved": "Scarlet & Violet—Paldea Evolved",
     "paldea evolved": "Scarlet & Violet—Paldea Evolved",
-    "sv1 scarlet violet": "Scarlet & Violet",
     "scarlet violet": "Scarlet & Violet",
-    "ss125 crown zenith": "Crown Zenith",
     "crown zenith": "Crown Zenith",
-    "ss12 silver tempest": "Silver Tempest",
     "silver tempest": "Silver Tempest",
-    "ss11 lost origin": "Lost Origin",
     "lost origin": "Lost Origin",
-    "ss105 pokemon go": "Pokémon GO",
     "pokemon go": "Pokémon GO",
-    "ss10 astral radiance": "Astral Radiance",
     "astral radiance": "Astral Radiance",
-    "ss9 brilliant stars": "Brilliant Stars",
     "brilliant stars": "Brilliant Stars",
-    "ss8 fusion strike": "Fusion Strike",
     "fusion strike": "Fusion Strike",
     "celebrations": "Celebrations",
-    "ss7 evolving skies": "Evolving Skies",
     "evolving skies": "Evolving Skies",
-    "ss6 chilling reign": "Chilling Reign",
     "chilling reign": "Chilling Reign",
-    "ss5 battle styles": "Battle Styles",
     "battle styles": "Battle Styles",
     "shining fates": "Shining Fates",
-    "ss4 vivid voltage": "Vivid Voltage",
     "vivid voltage": "Vivid Voltage",
     "champions path": "Champion's Path",
-    "ss3 darkness ablaze": "Darkness Ablaze",
     "darkness ablaze": "Darkness Ablaze",
-    "ss2 rebel clash": "Rebel Clash",
     "rebel clash": "Rebel Clash",
-    "ss1 sword and shield": "Sword & Shield",
     "sword shield": "Sword & Shield",
 }
 
-EXCLUDED_WORDS = (
-    "blister", "checklane", "check lane", "3-pack", "3 pack", "2-pack", "2 pack",
-    "mini album", "collector chest", "collection", "premium", "ultra premium",
-    "enhanced", "japonsky", "japonské", "korejsky", "korejské", "čínsky", "čínské",
-    "japanese", "korean", "chinese",
+EXCLUDES = (
+    "blister", "collection", "premium collection", "ultra premium",
+    "tin", "case", "display case", "bundle display", "enhanced",
+    "album", "sleeve", "obal", "deck",
+    "japanese", "japonsk", "korean", "korejsk", "chinese", "cinsk",
 )
 
-
-def normalize(value: str) -> str:
-    value = unicodedata.normalize("NFKD", value)
+def norm(value: str) -> str:
+    value = unicodedata.normalize("NFKD", value or "")
     value = "".join(c for c in value if not unicodedata.combining(c))
     value = value.lower().replace("&", " and ")
     return re.sub(r"[^a-z0-9]+", " ", value).strip()
 
-
-def get(session: requests.Session, url: str) -> requests.Response:
-    response = session.get(url, headers=HEADERS, timeout=30)
+def fetch(session: requests.Session, url: str) -> requests.Response:
+    response = session.get(url, headers=HEADERS, timeout=TIMEOUT)
     response.raise_for_status()
-    time.sleep(0.35)
     return response
 
+def sitemap_urls(base: str) -> list[str]:
+    return [
+        urljoin(base, "/sitemap.xml"),
+        urljoin(base, "/sitemap_index.xml"),
+        urljoin(base, "/sitemap-index.xml"),
+        urljoin(base, "/product-sitemap.xml"),
+        urljoin(base, "/sitemap_products_1.xml"),
+    ]
 
-def discover_product_urls(session: requests.Session) -> set[str]:
-    urls: set[str] = set()
-    for category_url in CATEGORY_URLS:
-        for page in range(1, 20):
-            url = category_url if page == 1 else f"{category_url}?page={page}"
-            soup = BeautifulSoup(get(session, url).text, "html.parser")
-            page_urls = {
-                urljoin(BASE_URL, a["href"].split("#")[0])
-                for a in soup.select('a[href*="/produkty/"]')
-                if re.search(r"/produkty/[^/]+/\d+-[^/]+/?$", a.get("href", ""))
-            }
-            new_urls = page_urls - urls
-            urls.update(page_urls)
-            if page > 1 and not new_urls:
-                break
-    return urls
+def parse_sitemap(content: bytes, url: str) -> list[str]:
+    if url.endswith(".gz"):
+        try:
+            content = gzip.decompress(content)
+        except OSError:
+            pass
+    try:
+        root = ET.fromstring(content)
+    except ET.ParseError:
+        return []
+    return [x.text.strip() for x in root.iter() if x.tag.endswith("loc") and x.text]
 
-
-def text_after_label(text: str, label: str) -> str | None:
-    match = re.search(
-        rf"{re.escape(label)}\s*:\s*(.+?)(?=\s+(?:Dostupnost|Cena s DPH|Edice|"
-        rf"Typ hráče|Jazyk|Druh produktu|Výrobce|Záruční lhůta)\s*:|$)",
-        text,
-        flags=re.IGNORECASE,
+def looks_relevant(url: str) -> bool:
+    n = norm(url)
+    return (
+        any(alias in n for alias in ALIASES)
+        and any(x in n for x in ("booster", "bundle", "elite trainer", "etb", "display"))
+        and not any(norm(x) in n for x in EXCLUDES)
     )
-    return match.group(1).strip() if match else None
 
+def discover(base: str) -> set[str]:
+    queue = sitemap_urls(base)
+    seen: set[str] = set()
+    products: set[str] = set()
 
-def parse_price(text: str) -> int | None:
-    match = re.search(r"Cena s DPH\s*:\s*([\d\s\u00a0]+)\s*Kč", text, re.I)
-    if not match:
-        return None
-    digits = re.sub(r"\D", "", match.group(1))
-    return int(digits) if digits else None
+    with requests.Session() as session:
+        while queue and len(seen) < MAX_SITEMAPS:
+            url = queue.pop(0)
+            if url in seen:
+                continue
+            seen.add(url)
+            try:
+                links = parse_sitemap(fetch(session, url).content, url)
+            except requests.RequestException:
+                continue
 
+            for link in links:
+                if "sitemap" in link.lower() or link.endswith((".xml", ".xml.gz")):
+                    if len(queue) + len(seen) < MAX_SITEMAPS:
+                        queue.append(link)
+                elif looks_relevant(link):
+                    products.add(link)
+                    if len(products) >= MAX_PRODUCTS:
+                        return products
+    return products
 
-def map_edition(edition_raw: str | None, title: str) -> str | None:
-    title_n = normalize(title)
-    edition_n = normalize(edition_raw or "")
+def flatten_jsonld(value: Any):
+    if isinstance(value, list):
+        for item in value:
+            yield from flatten_jsonld(item)
+    elif isinstance(value, dict):
+        if "@graph" in value:
+            yield from flatten_jsonld(value["@graph"])
+        yield value
 
-    if "black bolt" in title_n:
-        return "Scarlet & Violet—Black Bolt"
-    if "white flare" in title_n:
-        return "Scarlet & Violet—White Flare"
-
-    # Nejprve přesná hodnota z parametru Edice.
-    if edition_n in EDITION_ALIASES:
-        return EDITION_ALIASES[edition_n]
-
-    # Potom hledání nejdelšího aliasu v názvu produktu.
-    for alias in sorted(EDITION_ALIASES, key=len, reverse=True):
-        mapped = EDITION_ALIASES[alias]
-        if mapped and alias in title_n:
-            return mapped
+def product_jsonld(soup: BeautifulSoup) -> dict[str, Any] | None:
+    for script in soup.select('script[type="application/ld+json"]'):
+        try:
+            raw = json.loads(script.get_text(strip=True))
+        except Exception:
+            continue
+        for item in flatten_jsonld(raw):
+            item_type = item.get("@type")
+            types = item_type if isinstance(item_type, list) else [item_type]
+            if "Product" in types:
+                return item
     return None
 
-
-def map_product_type(raw_type: str | None, title: str) -> str | None:
-    combined = normalize(f"{raw_type or ''} {title}")
-    title_n = normalize(title)
-
-    if any(normalize(word) in title_n for word in EXCLUDED_WORDS):
+def number(value: Any) -> int | None:
+    if value is None:
         return None
-    if "elite trainer box" in combined:
+    match = re.search(r"\d[\d\s.,]*", str(value))
+    if not match:
+        return None
+    text = match.group(0).replace("\xa0", "").replace(" ", "").replace(",", ".")
+    text = re.sub(r"[^\d.]", "", text)
+    try:
+        result = round(float(text))
+        return result if 20 <= result <= 200000 else None
+    except ValueError:
+        return None
+
+def fallback_price(soup: BeautifulSoup, text: str) -> int | None:
+    selectors = (
+        '[itemprop="price"]', 'meta[property="product:price:amount"]',
+        ".price-final", ".product-price", ".price", "[data-price]",
+    )
+    for selector in selectors:
+        for el in soup.select(selector):
+            value = el.get("content") or el.get("data-price") or el.get_text(" ", strip=True)
+            result = number(value)
+            if result:
+                return result
+    for match in re.finditer(r"([\d\s]{2,})\s*Kč", text, re.I):
+        result = number(match.group(1))
+        if result:
+            return result
+    return None
+
+def edition_for(title: str) -> str | None:
+    n = norm(title)
+    for alias in sorted(ALIASES, key=len, reverse=True):
+        if alias in n:
+            return ALIASES[alias]
+    return None
+
+def type_for(title: str) -> str | None:
+    n = f" {norm(title)} "
+    if any(norm(x) in n for x in EXCLUDES):
+        return None
+    if "elite trainer box" in n or re.search(r"\betb\b", n):
         return "etb"
-    if "booster bundle" in combined:
+    if "booster bundle" in n:
         return "bundle"
-    if "booster box" in combined:
+    if "booster box" in n or "booster display" in n:
         return "box"
-    if re.search(r"\bbooster\b", combined):
+    if "booster pack" in n or re.search(r"\bbooster\b", n):
         return "booster"
     return None
 
+def status_for(availability: str, page_text: str) -> str:
+    n = norm(f"{availability} {page_text[:2500]}")
+    if any(x in n for x in (
+        "out of stock", "outofstock", "vyprodano", "neni skladem",
+        "nedostupne", "momentálně nedostup", "momentalne nedostup",
+    )):
+        return "out_of_stock"
+    if any(x in n for x in (
+        "in stock", "instock", "skladem", "lze objednat",
+        "predobjednav", "preorder",
+    )):
+        return "in_stock"
+    return "out_of_stock"
 
-def parse_product(session: requests.Session, url: str) -> dict[str, Any] | None:
-    soup = BeautifulSoup(get(session, url).text, "html.parser")
+def parse_product(url: str, shop_name: str) -> dict[str, Any] | None:
+    with requests.Session() as session:
+        try:
+            response = fetch(session, url)
+        except requests.RequestException:
+            return None
+
+    soup = BeautifulSoup(response.text, "html.parser")
+    text = soup.get_text(" ", strip=True)
     title_el = soup.select_one("h1")
-    if not title_el:
-        return None
+    title = title_el.get_text(" ", strip=True) if title_el else ""
+    price = None
+    availability = ""
+    canonical = response.url
 
-    title = title_el.get_text(" ", strip=True)
-    page_text = soup.get_text(" ", strip=True)
-    language = text_after_label(page_text, "Jazyk")
+    product = product_jsonld(soup)
+    if product:
+        title = product.get("name") or title
+        offers = product.get("offers") or {}
+        if isinstance(offers, list):
+            offers = offers[0] if offers else {}
+        if isinstance(offers, dict):
+            price = number(offers.get("price") or offers.get("lowPrice"))
+            availability = str(offers.get("availability") or "")
+            canonical = offers.get("url") or product.get("url") or canonical
 
-    # U produktů bez vyplněného jazyka povolíme pouze názvy bez označení cizího jazyka.
-    if language and "anglictina" not in normalize(language):
-        return None
-    if any(word in normalize(title) for word in ("japonsky", "korejsky", "cinsky")):
-        return None
+    edition = edition_for(title)
+    product_type = type_for(title)
+    price = price or fallback_price(soup, text)
 
-    raw_type = text_after_label(page_text, "Druh produktu")
-    product_type = map_product_type(raw_type, title)
-    if not product_type:
+    if not title or not edition or not product_type or not price:
         return None
-
-    edition_raw = text_after_label(page_text, "Edice")
-    edition = map_edition(edition_raw, title)
-    if not edition:
-        return None
-
-    price = parse_price(page_text)
-    if price is None or price <= 0:
-        return None
-
-    availability = text_after_label(page_text, "Dostupnost") or ""
-    availability_n = normalize(availability + " " + page_text[:1500])
-    in_stock = (
-        "skladem" in availability_n
-        or "predobjednavka" in availability_n
-        or "lze objednat" in availability_n
-    ) and "docasne nedostupne" not in availability_n and "neni momentalne dostupny" not in availability_n
 
     return {
         "edition": edition,
         "type": product_type,
         "price": price,
-        "status": "in_stock" if in_stock else "out_of_stock",
-        "url": url,
+        "status": status_for(availability, text),
+        "url": canonical,
         "title": title,
-        "source_name": "Veselý drak",
+        "source_name": shop_name,
     }
 
-
-def choose_better(old: dict[str, Any] | None, new: dict[str, Any]) -> dict[str, Any]:
+def choose(old: dict[str, Any] | None, new: dict[str, Any]) -> dict[str, Any]:
     if old is None:
         return new
-    # Preferuj skladovou nabídku; jinak levnější standardní produkt.
     if old["status"] != new["status"]:
         return new if new["status"] == "in_stock" else old
     return new if new["price"] < old["price"] else old
 
-
 def main() -> None:
-    if not DATA_FILE.exists():
-        raise SystemExit(f"Chybí {DATA_FILE}")
-
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    known_editions = {edition["name"] for edition in data["editions"]}
-    found: dict[tuple[str, str], dict[str, Any]] = {}
+    editions = {item["name"]: item for item in data["editions"]}
+    shop_ids = {item["id"] for item in data["shops"]}
+    checked = datetime.now().astimezone().strftime("%d. %m. %Y %H:%M")
 
-    with requests.Session() as session:
-        urls = sorted(discover_product_urls(session))
-        print(f"Nalezeno {len(urls)} produktových URL.")
+    successful = 0
+    total = 0
 
-        for index, url in enumerate(urls, start=1):
-            try:
-                product = parse_product(session, url)
-                if not product or product["edition"] not in known_editions:
+    for shop_id, shop_name, base in SHOPS:
+        if shop_id not in shop_ids:
+            continue
+
+        print(f"\n=== {shop_name} ===", flush=True)
+        candidates = discover(base)
+        print(f"Kandidátní stránky: {len(candidates)}", flush=True)
+
+        if not candidates:
+            print("Obchod nebylo možné načíst; stará data zůstávají.", flush=True)
+            continue
+
+        found: dict[tuple[str, str], dict[str, Any]] = {}
+        with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as executor:
+            futures = [
+                executor.submit(parse_product, url, shop_name)
+                for url in candidates
+            ]
+            for future in concurrent.futures.as_completed(futures):
+                product = future.result()
+                if not product:
                     continue
                 key = (product["edition"], product["type"])
-                found[key] = choose_better(found.get(key), product)
-                print(f"[{index}/{len(urls)}] {product['edition']} / {product['type']} / {product['price']} Kč")
-            except requests.RequestException as exc:
-                print(f"VAROVÁNÍ: {url}: {exc}")
+                found[key] = choose(found.get(key), product)
 
-    checked_at = datetime.now().astimezone().strftime("%-d. %-m. %Y %H:%M")
-    for edition in data["editions"]:
-        # Veselého draka vždy přepiš aktuálním výsledkem; ostatních obchodů se nedotýkej.
-        current: dict[str, Any] = {}
-        for product_type in ("booster", "bundle", "box", "etb"):
-            product = found.get((edition["name"], product_type))
-            if product:
-                product.pop("edition", None)
-                product.pop("type", None)
-                product["last_checked"] = checked_at
-                current[product_type] = product
-        edition.setdefault("offers", {})[SHOP_ID] = current
+        print(f"Použitelné nabídky: {len(found)}", flush=True)
+        successful += 1
 
-    data["updated_at"] = checked_at
+        for edition in editions.values():
+            edition.setdefault("offers", {})[shop_id] = {}
+
+        for (edition_name, product_type), offer in found.items():
+            if edition_name not in editions:
+                continue
+            clean = dict(offer)
+            clean.pop("edition", None)
+            clean.pop("type", None)
+            clean["last_checked"] = checked
+            editions[edition_name]["offers"][shop_id][product_type] = clean
+            total += 1
+
+    if successful == 0:
+        raise SystemExit("Ani jeden obchod nebylo možné zkontrolovat.")
+
+    data["updated_at"] = f"{checked} – zkontrolováno {successful}/{len(SHOPS)} obchodů"
     DATA_FILE.write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Hotovo. Aktualizováno {len(found)} kombinací edice/produkt.")
-
+    print(f"\nHotovo: {total} aktuálních nabídek.", flush=True)
 
 if __name__ == "__main__":
     main()
