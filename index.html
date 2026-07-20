@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokémon TCG Price Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Pokémon TCG Price Tracker</h1>
+      <p>Anglické Booster Packy, Booster Bundly, Booster Boxy a Elite Trainer Boxy</p>
+    </div>
+    <div class="updated" id="updatedAt">Načítám data…</div>
+  </header>
+  <main>
+    <section class="legend">
+      <span><i class="dot in-stock"></i>Skladem / lze objednat</span>
+      <span><i class="dot out-stock"></i>Vyprodáno</span>
+      <span><i class="dot unknown"></i>Nenalezeno / odstraněno</span>
+    </section>
+    <div class="table-wrap">
+      <table>
+        <thead id="tableHead"></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

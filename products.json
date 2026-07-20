@@ -1,0 +1,125 @@
+{
+  "updated_at": "20. 7. 2026 18:00",
+  "shops": [
+    {
+      "id": "vesely-drak",
+      "name": "Veselý drak"
+    },
+    {
+      "id": "fyft",
+      "name": "FYFT"
+    },
+    {
+      "id": "smarty",
+      "name": "Smarty"
+    },
+    {
+      "id": "alza",
+      "name": "Alza"
+    }
+  ],
+  "editions": [
+    {
+      "name": "30th Celebration",
+      "release_date": "16. 9. 2026",
+      "offers": {
+        "vesely-drak": {
+          "etb": {
+            "price": 1299,
+            "status": "out_of_stock",
+            "url": "https://www.vesely-drak.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          }
+        },
+        "fyft": {},
+        "smarty": {
+          "bundle": {
+            "price": 749,
+            "status": "in_stock",
+            "url": "https://www.smarty.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          },
+          "etb": {
+            "price": 1399,
+            "status": "in_stock",
+            "url": "https://www.smarty.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          }
+        },
+        "alza": {}
+      }
+    },
+    {
+      "name": "Prismatic Evolutions",
+      "release_date": "17. 1. 2025",
+      "offers": {
+        "vesely-drak": {
+          "booster": {
+            "price": 249,
+            "status": "out_of_stock",
+            "url": "https://www.vesely-drak.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          },
+          "bundle": {
+            "price": 1499,
+            "status": "out_of_stock",
+            "url": "https://www.vesely-drak.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          },
+          "etb": {
+            "price": 1999,
+            "status": "in_stock",
+            "url": "https://www.vesely-drak.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          }
+        },
+        "fyft": {
+          "booster": {
+            "price": 259,
+            "status": "in_stock",
+            "url": "https://www.fyft.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          }
+        },
+        "smarty": {},
+        "alza": {
+          "booster": {
+            "price": 269,
+            "status": "in_stock",
+            "url": "https://www.alza.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          }
+        }
+      }
+    },
+    {
+      "name": "Evolving Skies",
+      "release_date": "27. 8. 2021",
+      "offers": {
+        "vesely-drak": {
+          "booster": {
+            "price": 699,
+            "status": "out_of_stock",
+            "url": "https://www.vesely-drak.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          },
+          "box": {
+            "price": 23999,
+            "status": "out_of_stock",
+            "url": "https://www.vesely-drak.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          },
+          "etb": {
+            "price": 8999,
+            "status": "out_of_stock",
+            "url": "https://www.vesely-drak.cz/",
+            "last_checked": "20. 7. 2026 18:00"
+          }
+        },
+        "fyft": {},
+        "smarty": {},
+        "alza": {}
+      }
+    }
+  ]
+}
