@@ -1,5 +1,5 @@
 {
-  "updated_at": "Čeká na první automatickou kontrolu",
+  "updated_at": "20. 07. 2026 16:09 – zkontrolováno 9/17 obchodů",
   "shops": [
     {
       "id": "vesely-drak",
@@ -77,8 +77,42 @@
       "offers": {
         "vesely-drak": {},
         "fyft": {},
-        "gengar": {},
-        "cardstore": {},
+        "gengar": {
+          "booster": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/p/pokemon-30th-celebration-booster",
+            "title": "Pokémon 30th Celebration Booster",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/elite-trainer-box/p-mega-evolution/30th-celebration",
+            "title": "Elite Trainer Boxy - Mega Evolution - 30th Celebration",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/p/pokemon-30th-celebration-booster-bundle",
+            "title": "Pokémon 30th Celebration Booster Bundle",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "cardstore": {
+          "etb": {
+            "price": 50,
+            "status": "in_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--30th-celebration-elite-trainer-box/",
+            "title": "Pokémon TCG: 30th Celebration - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pokemall": {},
         "pandastic": {},
         "pokemon4u": {},
@@ -101,8 +135,50 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "bundle": {
+            "price": 1049,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-pitch-black-booster-bundle/",
+            "title": "Pokémon TCG Pitch Black Booster Bundle",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "box": {
+            "price": 4899,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pitch-black/pokemon-tcg-me05-pitch-black-booster-box/",
+            "title": "Pokémon TCG: ME05 Pitch Black - Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 139,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pitch-black/pokemon-tcg-me05-pitch-black-booster/",
+            "title": "Pokémon TCG: ME05 Pitch Black - Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1899,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pitch-black/pokemon-tcg-me05-pitch-black-elite-trainer-box/",
+            "title": "Pokémon TCG: ME05 Pitch Black - Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pitch-black/pokemon-tcg-me05-pitch-black-booster-bundle/",
+            "title": "Pokémon TCG: ME05 Pitch Black - Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -114,7 +190,24 @@
         "tcgkarty": {},
         "pokemoncards": {},
         "mewtwo": {},
-        "alola": {}
+        "alola": {
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--pitch-black-booster/",
+            "title": "Pokémon TCG: Pitch Black Booster",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 1099,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--pitch-black-booster-bundle/",
+            "title": "Pokémon TCG: Pitch Black Booster Bundle",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        }
       }
     },
     {
@@ -124,10 +217,110 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
-        "pandastic": {},
-        "pokemon4u": {},
+        "cardstore": {
+          "bundle": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--chaos-rising-booster-bundle/",
+            "title": "Pokémon TCG: Chaos Rising - Booster Bundle",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1699,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--chaos-rising-elite-trainer-box/",
+            "title": "Pokémon TCG: Chaos Rising - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 4599,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--chaos-rising-booster-box/",
+            "title": "Pokémon TCG: Chaos Rising - Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "box": {
+            "price": 5199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/mega-evolution-chaos-rising/pokemon-tcg-me04-booster-box-chaos-rising/",
+            "title": "Pokémon TCG: ME04 - Chaos Rising Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 135,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/mega-evolution-chaos-rising/pokemon-tcg-me04-chaos-rising-booster-pack/",
+            "title": "Pokémon TCG: ME04- Chaos Rising Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 949,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/mega-evolution-chaos-rising/pokemon-tcg-me04-booster-bundle-chaos-rising/",
+            "title": "Pokémon TCG: ME04 - Chaos Rising Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/mega-evolution-chaos-rising/pokemon-tcg-me04-elite-trainer-box-chaos-rising/",
+            "title": "Pokémon TCG: ME04 - Chaos Rising Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pandastic": {
+          "box": {
+            "price": 5499,
+            "status": "in_stock",
+            "url": "https://www.pandastic.cz/pokemon-tcg--me04-chaos-rising-booster-box-2/",
+            "title": "Pokémon TCG: ME04 Chaos Rising - Booster Box",
+            "source_name": "Pandastic",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 999,
+            "status": "in_stock",
+            "url": "https://www.pandastic.cz/pokemon-tcg--me04-chaos-rising-booster-bundle-2/",
+            "title": "Pokémon TCG: ME04 Chaos Rising - Booster Bundle",
+            "source_name": "Pandastic",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.pandastic.cz/pokemon-tcg--me04-chaos-rising-elite-trainer-box-3/",
+            "title": "Pokémon TCG: ME04 Chaos Rising - Elite Trainer Box",
+            "source_name": "Pandastic",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemon4u": {
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--chaos-rising-elite-trainer-box/",
+            "title": "Pokémon TCG: Chaos Rising Elite Trainer Box",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--chaos-rising-booster/",
+            "title": "Pokémon TCG: Chaos Rising - Booster",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "smarty": {},
         "alza": {},
         "xzone": {},
@@ -137,7 +330,32 @@
         "tcgkarty": {},
         "pokemoncards": {},
         "mewtwo": {},
-        "alola": {}
+        "alola": {
+          "bundle": {
+            "price": 1099,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--chaos-rising-booster-bundle/",
+            "title": "Pokémon TCG: Chaos Rising Booster Bundle",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 5299,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--chaos-rising-booster-box/",
+            "title": "Pokémon TCG: Chaos Rising Booster Box",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--chaos-rising-booster/",
+            "title": "Pokémon TCG: Chaos Rising Booster",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        }
       }
     },
     {
@@ -145,12 +363,88 @@
       "release_date": "27. 3. 2026",
       "offers": {
         "vesely-drak": {},
-        "fyft": {},
+        "fyft": {
+          "etb": {
+            "price": 1899,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-perfect-order-elite-trainer-box/",
+            "title": "Pokémon: Perfect Order Elite Trainer Box",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 129,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-pokemon-perfect-order-booster/",
+            "title": "Pokémon: Pokémon Perfect Order - Booster",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-perfect-order-booster-bundle/",
+            "title": "Pokémon: Perfect Order Booster Bundle",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 4699,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-pokemon-perfect-order-booster-box/",
+            "title": "Pokémon: Pokémon Perfect Order - Booster Box",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "gengar": {},
         "cardstore": {},
-        "pokemall": {},
-        "pandastic": {},
-        "pokemon4u": {},
+        "pokemall": {
+          "box": {
+            "price": 4599,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/perfect-order/pokemon-tcg-me03-perfect-order-booster-box/",
+            "title": "Pokémon TCG: ME03 Perfect Order - Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 135,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/perfect-order/pokemon-tcg-perfect-order-booster-pack/",
+            "title": "Pokemon TCG: Perfect Order Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pandastic": {
+          "bundle": {
+            "price": 949,
+            "status": "out_of_stock",
+            "url": "https://www.pandastic.cz/pokemon-tcg--me03-perfect-order-booster-bundle/",
+            "title": "Pokémon TCG: ME03 Perfect Order - Booster Bundle",
+            "source_name": "Pandastic",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1799,
+            "status": "out_of_stock",
+            "url": "https://www.pandastic.cz/pokemon-tcg--me03-perfect-order-elite-trainer-box/",
+            "title": "Pokémon TCG: ME03 Perfect Order - Elite Trainer Box",
+            "source_name": "Pandastic",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemon4u": {
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--me03-perfect-order-elite-trainer-box/",
+            "title": "Pokémon TCG: ME03 - Perfect Order - Elite Trainer Box",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "smarty": {},
         "alza": {},
         "xzone": {},
@@ -160,7 +454,16 @@
         "tcgkarty": {},
         "pokemoncards": {},
         "mewtwo": {},
-        "alola": {}
+        "alola": {
+          "booster": {
+            "price": 159,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--perfect-order-booster/",
+            "title": "Pokémon TCG: Perfect Order Booster",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        }
       }
     },
     {
@@ -168,10 +471,44 @@
       "release_date": "30. 1. 2026",
       "offers": {
         "vesely-drak": {},
-        "fyft": {},
+        "fyft": {
+          "etb": {
+            "price": 2699,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-mega-evolution-ascended-heroes-elite-trainer-box/",
+            "title": "Pokémon: Mega Evolution Ascended Heroes Elite Trainer Box",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 2299,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-mega-evolution-ascended-heroes-booster-bundle/",
+            "title": "Pokémon: Mega Evolution Ascended Heroes Booster Bundle",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "gengar": {},
         "cardstore": {},
-        "pokemall": {},
+        "pokemall": {
+          "etb": {
+            "price": 4399,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/ascended-heroes/pokemon-tcg-ascended-heroes-elite-trainer-box/",
+            "title": "Pokémon TCG: Ascended Heroes Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/ascended-heroes/pokemon-tcg-me02-5-ascended-heroes-booster-bundle/",
+            "title": "Pokémon TCG: ME02.5 Ascended Heroes - Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -183,7 +520,24 @@
         "tcgkarty": {},
         "pokemoncards": {},
         "mewtwo": {},
-        "alola": {}
+        "alola": {
+          "etb": {
+            "price": 4499,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--mega-evolution-ascended-heroes-elite-trainer-box/",
+            "title": "Pokémon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 349,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--mega-evolution-ascended-heroes-booster/",
+            "title": "Pokémon TCG: Mega Evolution - Ascended Heroes Booster",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        }
       }
     },
     {
@@ -193,8 +547,66 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "box": {
+            "price": 6899,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--mega-evolution-phantasmal-flames-booster-box/",
+            "title": "Pokémon TCG: Mega Evolution Phantasmal Flames Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1799,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--mega-evolution-phantasmal-flames-elite-trainer-box/",
+            "title": "Pokémon TCG: Mega Evolution Phantasmal Flames Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 1199,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--mega-evolution-phantasmal-flames-booster-bundle/",
+            "title": "Pokémon TCG: Mega Evolution Phantasmal Flames Booster Bundle",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--mega-evolution-phantasmal-flames-booster/",
+            "title": "Pokémon TCG: Mega Evolution Phantasmal Flames Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "bundle": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/phantasmal-flames/pokemon-tcg-me02-phantasmal-flames-booster-bundle/",
+            "title": "Pokémon TCG: ME02 Phantasmal Flames - Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 4499,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/phantasmal-flames/pokemon-tcg-phantasmal-flames-elite-trainer-box/",
+            "title": "Pokémon TCG: Phantasmal Flames Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/phantasmal-flames/pokemon-tcg-phantasmal-flames-booster-pack/",
+            "title": "Pokémon TCG: Phantasmal Flames Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -206,7 +618,16 @@
         "tcgkarty": {},
         "pokemoncards": {},
         "mewtwo": {},
-        "alola": {}
+        "alola": {
+          "booster": {
+            "price": 299,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--phantasmal-flames-booster/",
+            "title": "Pokémon TCG: Phantasmal Flames Booster",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        }
       }
     },
     {
@@ -214,22 +635,197 @@
       "release_date": "26. 9. 2025",
       "offers": {
         "vesely-drak": {},
-        "fyft": {},
-        "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "fyft": {
+          "etb": {
+            "price": 1699,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-mega-evolution-elite-trainer-box-lucario/",
+            "title": "Pokémon: Mega Evolution Elite Trainer Box - Lucario",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 4499,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-mega-evolution-chaos-rising-booster-box/",
+            "title": "Pokémon: Mega Evolution: Chaos Rising - Booster Box",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 139,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-mega-evolution-chaos-rising-booster/",
+            "title": "Pokémon: Mega Evolution: Chaos Rising - Booster",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 1199,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-mega-evolution-chaos-rising-booster-bundle/",
+            "title": "Pokémon: Mega Evolution Chaos Rising Booster Bundle",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "gengar": {
+          "bundle": {
+            "price": 45,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/sk/p/pokemon-mega-evolution-pitch-black-booster-bundle",
+            "title": "Pokémon Mega Evolution - Pitch Black Booster Bundle",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 227,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/sk/p/pokemon-mega-evolution-pitch-black-booster-box",
+            "title": "Pokémon Mega Evolution - Pitch Black Booster Box",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 72,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/sk/p/pokemon-mega-evolution-elite-trainer-box-etb-gardevoir-hero-hero-deal",
+            "title": "Pokémon Mega Evolution: Elite Trainer Box (ETB) - Gardevoir (Hero Hero deal)",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/p/pokemon-mega-evolution-pitch-black-booster",
+            "title": "Pokémon Mega Evolution - Pitch Black Booster",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "cardstore": {
+          "box": {
+            "price": 5399,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-me01-mega-evolutions-booster-box/",
+            "title": "Pokémon TCG ME01 Mega Evolutions Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 4299,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/mega-evolutions/pokemon-tcg-mega-evolutions-elite-trainer-box-gardevoir/",
+            "title": "Pokémon TCG: Mega Evolutions Elite Trainer Box Gardevoir",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 4999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/mega-evolutions/pokemon-tcg-mega-evolutions-booster-box/",
+            "title": "Pokémon TCG: Mega Evolutions Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/mega-evolutions/pokemon-tcg-mega-evolutions-booster-pack/",
+            "title": "Pokémon TCG: Mega Evolutions Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
-        "pokemon4u": {},
+        "pokemon4u": {
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--mega-evolution-pitch-black-booster/",
+            "title": "Pokémon TCG: Mega Evolution Pitch Black - Booster",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--mega-evolution-perfect-order-booster-bundle/",
+            "title": "Pokémon TCG: Mega Evolution Perfect Order - Booster Bundle",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 4899,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--mega-evolution-pitch-black-booster-box/",
+            "title": "Pokémon TCG: Mega Evolution Pitch Black - Booster Box",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--mega-evolution-pitch-black-elite-trainer-box/",
+            "title": "Pokémon TCG: Mega Evolution Pitch Black - Elite Trainer Box",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "smarty": {},
         "alza": {},
         "xzone": {},
         "pompo": {},
-        "originalky": {},
+        "originalky": {
+          "bundle": {
+            "price": 963,
+            "status": "in_stock",
+            "url": "https://www.originalky.cz/pokemon-mega-evolution-5-pitch-black-booster-bundle-p448831/",
+            "title": "Pokémon - MEGA Evolution 5 - Pitch Black - Booster Bundle",
+            "source_name": "Originalky",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 159,
+            "status": "in_stock",
+            "url": "https://www.originalky.cz/pokemon-mega-evolution-5-pitch-black-booster-pack-p448828/",
+            "title": "Pokémon - MEGA Evolution 5 - Pitch Black - Booster Pack",
+            "source_name": "Originalky",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 2299,
+            "status": "in_stock",
+            "url": "https://www.originalky.cz/pokemon-mega-evolution-5-pitch-black-elite-trainer-box-p448833/",
+            "title": "Pokémon - MEGA Evolution 5 - Pitch Black - Elite Trainer Box",
+            "source_name": "Originalky",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "cerny-rytir": {},
         "tcgkarty": {},
         "pokemoncards": {},
         "mewtwo": {},
-        "alola": {}
+        "alola": {
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--mega-evolution-perfect-order-elite-trainer-box/",
+            "title": "Pokémon TCG: Mega Evolution - Perfect Order Elite Trainer Box",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 249,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/pokemon-tcg--mega-evolution-booster/",
+            "title": "Pokémon TCG: Mega Evolution Booster",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        }
       }
     },
     {
@@ -237,10 +833,61 @@
       "release_date": "18. 7. 2025",
       "offers": {
         "vesely-drak": {},
-        "fyft": {},
+        "fyft": {
+          "bundle": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-scarlet-violet-black-bolt-booster-bundle/",
+            "title": "Pokémon: Scarlet & Violet Black Bolt - Booster Bundle",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1699,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-scarlet-violet-10-5-black-bolt-elite-trainer-box/",
+            "title": "Pokémon: Scarlet & Violet 10.5 Black Bolt Elite Trainer Box",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "etb": {
+            "price": 2449,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--black-bolt-elite-trainer-box/",
+            "title": "Pokémon TCG: Black Bolt - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 1489,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/black-bolt-and-white-flare/pokemon-tcg-black-bolt-elite-trainer-box/",
+            "title": "Pokémon TCG: Black Bolt Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/black-bolt-and-white-flare/pokemon-tcg-black-bolt-booster-pack/",
+            "title": "Pokémon TCG: Black Bolt Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 1299,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/black-bolt-and-white-flare/pokemon-tcg-black-bolt-booster-bundle/",
+            "title": "Pokémon TCG: Black Bolt Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -260,17 +907,77 @@
       "release_date": "18. 7. 2025",
       "offers": {
         "vesely-drak": {},
-        "fyft": {},
+        "fyft": {
+          "bundle": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-scarlet-violet-white-flare-booster-bundle/",
+            "title": "Pokémon: Scarlet & Violet White Flare - Booster Bundle",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 2299,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon--scarlet-violet-10-5-white-flare-elite-trainer-box/",
+            "title": "Pokémon: Scarlet & Violet 10.5 White Flare Elite Trainer Box",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "etb": {
+            "price": 2349,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--white-flare-elite-trainer-box/",
+            "title": "Pokémon TCG: White Flare - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 1399,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/black-bolt-and-white-flare/pokemon-tcg-white-flare-elite-trainer-box/",
+            "title": "Pokémon TCG: White Flare Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 1199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/black-bolt-and-white-flare/pokemon-tcg-white-flare-booster-bundle/",
+            "title": "Pokémon TCG: White Flare Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 139,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/black-bolt-and-white-flare/pokemon-tcg-white-flare-booster-pack/",
+            "title": "Pokémon TCG: White Flare Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
         "alza": {},
         "xzone": {},
         "pompo": {},
-        "originalky": {},
+        "originalky": {
+          "booster": {
+            "price": 180,
+            "status": "in_stock",
+            "url": "https://www.originalky.cz/pokemon-tcg-white-flare-booster-pack-jp-p359607/",
+            "title": "Pokemon TCG: White Flare - Booster Pack (JP)",
+            "source_name": "Originalky",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "cerny-rytir": {},
         "tcgkarty": {},
         "pokemoncards": {},
@@ -306,21 +1013,100 @@
       "release_date": "28. 3. 2025",
       "offers": {
         "vesely-drak": {},
-        "fyft": {},
-        "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
-        "pandastic": {},
+        "fyft": {
+          "booster": {
+            "price": 129,
+            "status": "out_of_stock",
+            "url": "https://www.fyft.cz/pokemon-scarlet-violet-9-journey-together-booster/",
+            "title": "Pokémon: Scarlet & Violet 9 Journey Together - Booster",
+            "source_name": "FYFT",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "gengar": {
+          "box": {
+            "price": 165,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/sk/p/pokemon-scarlet-violet-booster-box-journey-together-hero-hero-deal",
+            "title": "Pokémon Scarlet & Violet-  Booster box Journey Together (Hero Hero deal)",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "cardstore": {
+          "etb": {
+            "price": 1349,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--journey-together-elite-trainer-box/",
+            "title": "Pokémon TCG: Journey Together - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 115,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--journey-together-booster/",
+            "title": "Pokémon TCG: Journey Together - Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 4099,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--journey-together-booster-box/",
+            "title": "Pokémon TCG: Journey Together Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 135,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/journey-together/pokemon-tcg-journey-together-booster-pack/",
+            "title": "Pokémon TCG: Journey Together Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pandastic": {
+          "box": {
+            "price": 4799,
+            "status": "out_of_stock",
+            "url": "https://www.pandastic.cz/journey-together-booster-display-box/",
+            "title": "Journey Together Booster Display Box",
+            "source_name": "Pandastic",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pokemon4u": {},
         "smarty": {},
         "alza": {},
         "xzone": {},
         "pompo": {},
-        "originalky": {},
+        "originalky": {
+          "booster": {
+            "price": 93,
+            "status": "in_stock",
+            "url": "https://www.originalky.cz/pokemon-tcg-scarlet-violet-9-battle-partners-journey-together-booster-pack-jp-p341800/",
+            "title": "Pokemon TCG: Scarlet & Violet 9 - Battle Partners (Journey Together) - Booster Pack (JP)",
+            "source_name": "Originalky",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "cerny-rytir": {},
         "tcgkarty": {},
         "pokemoncards": {},
-        "mewtwo": {},
+        "mewtwo": {
+          "booster": {
+            "price": 149,
+            "status": "in_stock",
+            "url": "https://www.mewtwo.eu/pokemon-booster/pokemon-journey-together-booster/",
+            "title": "Pokémon Journey Together Booster",
+            "source_name": "Mewtwo.eu",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "alola": {}
       }
     },
@@ -330,11 +1116,95 @@
       "offers": {
         "vesely-drak": {},
         "fyft": {},
-        "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "gengar": {
+          "bundle": {
+            "price": 111,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/en/p/pokemon-scarlet-violet-prismatic-evolutions-booster-bundle-hero-hero-deal",
+            "title": "Pokémon Scarlet & Violet - Prismatic Evolutions Booster Bundle (Hero Hero deal)",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 334,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/p/pokemon-prismatic-evolutions-booster-hero-hero-deal",
+            "title": "Pokémon Prismatic Evolutions Booster (Hero Hero deal)",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/booster-box/p-scarlet-violet/prismatic-evolutions",
+            "title": "Booster Boxy - Scarlet & Violet - Prismatic Evolutions",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "cardstore": {
+          "booster": {
+            "price": 259,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-scarlet-violet--prismatic-evolutions---booster/",
+            "title": "Pokémon Scarlet & Violet: Prismatic Evolutions — Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1349,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--prismatic-evolutions-elite-trainer-box/",
+            "title": "Pokémon TCG: Prismatic Evolutions - Elite Trainer Box Datum vydání: 17. ledna 2025",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 2399,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--prismatic-evolutions-booster-bundle/",
+            "title": "Pokémon TCG: Prismatic Evolutions - Booster Bundle",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 6399,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/prismatic-evolutions/pokemon-tcg-prismatic-evolutions-elite-trainer-box/",
+            "title": "Pokémon TCG: Prismatic Evolutions Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 3199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/prismatic-evolutions/pokemon-tcg-prismatic-evolutions-booster-bundle/",
+            "title": "Pokémon TCG: Prismatic Evolutions Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/prismatic-evolutions/pokemon-tcg-prismatic-evolutions-booster-pack/",
+            "title": "Pokémon TCG: Prismatic Evolutions Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
-        "pokemon4u": {},
+        "pokemon4u": {
+          "bundle": {
+            "price": 3499,
+            "status": "out_of_stock",
+            "url": "https://www.pokemon4u.cz/pokemon-tcg--scarlet-violet-prismatic-evolutions-booster-bundle/",
+            "title": "Pokémon TCG: Scarlet & Violet - Prismatic Evolutions Booster Bundle",
+            "source_name": "Pokémon4U",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "smarty": {},
         "alza": {},
         "xzone": {},
@@ -343,7 +1213,16 @@
         "cerny-rytir": {},
         "tcgkarty": {},
         "pokemoncards": {},
-        "mewtwo": {},
+        "mewtwo": {
+          "bundle": {
+            "price": 2499,
+            "status": "out_of_stock",
+            "url": "https://www.mewtwo.eu/booster-boxy/pokemon-prismatic-evolution-booster-bundle/",
+            "title": "Pokémon Prismatic Evolution Booster Bundle",
+            "source_name": "Mewtwo.eu",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "alola": {}
       }
     },
@@ -353,9 +1232,68 @@
       "offers": {
         "vesely-drak": {},
         "fyft": {},
-        "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "gengar": {
+          "box": {
+            "price": 186,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/sk/p/pokemon-scarlet-violet-booster-box-surging-sparks-hero-hero-deal",
+            "title": "Pokémon Scarlet & Violet-  Booster box Surging Sparks (Hero Hero deal)",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "cardstore": {
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--surging-sparks-elite-trainer-box/",
+            "title": "Pokémon TCG: Scarlet & Violet Surging Sparks Elite Trainer Box Datum vydání: 8. listopadu 2024",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 139,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--scarlet-violet-surging-sparks-booster/",
+            "title": "Pokémon TCG: Scarlet & Violet Surging Sparks Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 2299,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--scarlet-violet-surging-sparks-half-booster-box/",
+            "title": "Pokémon TCG: Scarlet & Violet Surging Sparks Half Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "box": {
+            "price": 3399,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/surging-sparks/pokemon-tcg-surging-sparks-half-booster-box/",
+            "title": "Pokémon TCG: Surging Sparks Half Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 3899,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/surging-sparks/pokemon-tcg-surging-sparks-elite-trainer-box/",
+            "title": "Pokémon TCG: Surging Sparks Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 209,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/surging-sparks/pokemon-tcg-surging-sparks-booster-pack/",
+            "title": "Pokémon TCG: Surging Sparks Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -366,7 +1304,16 @@
         "cerny-rytir": {},
         "tcgkarty": {},
         "pokemoncards": {},
-        "mewtwo": {},
+        "mewtwo": {
+          "booster": {
+            "price": 179,
+            "status": "out_of_stock",
+            "url": "https://www.mewtwo.eu/pokemon-booster/pokemon-surging-sparks-booster/",
+            "title": "Pokémon Surging Sparks Booster",
+            "source_name": "Mewtwo.eu",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "alola": {}
       }
     },
@@ -377,8 +1324,58 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "box": {
+            "price": 3499,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--stellar-crown-booster-box/",
+            "title": "Pokémon TCG: Stellar Crown Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1299,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--stellar-crown-elite-trainer-box/",
+            "title": "Pokémon TCG: Stellar Crown Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 99,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--stellar-crown-booster/",
+            "title": "Pokémon TCG: Stellar Crown Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 159,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/stellar-crown/pokemon-tcg-stellar-crown-booster-pack/",
+            "title": "Pokémon TCG: Stellar Crown Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 3099,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/stellar-crown/pokemon-tcg-stellar-crown-booster-box/",
+            "title": "Pokémon TCG: Stellar Crown Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/stellar-crown/pokemon-tcg-stellar-crown-elite-trainer-box/",
+            "title": "Pokémon TCG: Stellar Crown Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -400,8 +1397,50 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "bundle": {
+            "price": 499,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--shrouded-fable-booster-bundle/",
+            "title": "Pokémon TCG: Shrouded Fable Booster Bundle",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 949,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-scarlet-violet-shrouded-fable-elite-trainer-box/",
+            "title": "Pokémon Scarlet & Violet Shrouded Fable - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 75,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--scarlet-and-violet-shrouded-fable-booster/",
+            "title": "Pokémon TCG: Scarlet and Violet - Shrouded Fable Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 89,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/shrouded-fable/pokemon-tcg-shrouded-fable-booster-pack/",
+            "title": "Pokémon TCG: Shrouded Fable Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 849,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/shrouded-fable/pokemon-tcg-shrouded-fable-elite-trainer-box/",
+            "title": "Pokémon TCG: Shrouded Fable Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -423,8 +1462,58 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 119,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-twilight-masquerade-booster/",
+            "title": "Pokémon TCG Twilight Masquerade Scarlet & Violet Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 1399,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--twilight-masquerade-half-booster-box/",
+            "title": "Pokémon TCG: Twilight Masquerade - Half Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 929,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-scarlet-violet-twilight-masquerade-elite-trainer-box/",
+            "title": "Pokémon Scarlet & Violet Twilight Masquerade - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 249,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/pokemon-tcg-twilight-masquerade-booster-pack/",
+            "title": "Pokémon TCG: Twilight Masquerade Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/twilight-masquerade/pokemon-tcg-twilight-masquerade-elite-trainer-box/",
+            "title": "Pokémon TCG: Twilight Masquerade Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 2999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/twilight-masquerade/pokemon-tcg-twilight-masquerade-booster-box/",
+            "title": "Pokémon TCG: Twilight Masquerade Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -446,8 +1535,50 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 99,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-temporal-forces-booster/",
+            "title": "Pokémon TCG Temporal Forces Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 999,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-temporal-forces-elite-trainer-box/",
+            "title": "Pokémon TCG Temporal Forces Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 1899,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-temporal-forces-half-booster-box/",
+            "title": "Pokémon TCG Temporal Forces Half Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 849,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/temporal-forces/pokemon-tcg-temporal-forces-elite-trainer-box-walking-wake/",
+            "title": "Pokémon TCG: Temporal Forces Elite Trainer Box- Walking Wake (modrý)",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 129,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/pokemon-tcg-temporal-forces-booster-pack/",
+            "title": "Pokémon TCG: Temporal Forces Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -468,9 +1599,60 @@
       "offers": {
         "vesely-drak": {},
         "fyft": {},
-        "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "gengar": {
+          "booster": {
+            "price": 169,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/p/pokemon-scarlet-violet-paldean-fates-booster-hero-hero-deal",
+            "title": "Pokémon Scarlet & Violet - Paldean Fates Booster (Hero Hero deal)",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "cardstore": {
+          "bundle": {
+            "price": 599,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--paldean-fates-booster-bundle/",
+            "title": "Pokémon TCG: Paldean Fates Booster Bundle",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 299,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--paldean-fates-booster/",
+            "title": "Pokémon TCG: Paldean Fates Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 9499,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paldean-fates/pokemon-tcg-paldean-fates-elite-trainer-box/",
+            "title": "Pokémon TCG: Paldean Fates Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 139,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paldean-fates/pokemon-tcg-paldean-fates-booster-pack/",
+            "title": "Pokémon TCG: Paldean Fates Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "bundle": {
+            "price": 649,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paldean-fates/pokemon-tcg-paldean-fates-booster-bundle/",
+            "title": "Pokémon TCG: Paldean Fates Booster Bundle",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -492,8 +1674,58 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "etb": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-paradox-rift-elite-trainer-box-iron-bundle/",
+            "title": "Pokémon Paradox Rift Elite Trainer Box - Iron Bundle",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 99,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-paradox-rift-booster-balicek/",
+            "title": "Pokémon Paradox Rift Booster Balíček",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 3599,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/paradox-rift-booster-box/",
+            "title": "Pokémon TCG: Paradox Rift Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paradox-rift/pokemon-tcg-paradox-rift-elite-trainer-box-roaring-moon/",
+            "title": "Pokémon TCG: Paradox Rift Elite Trainer Box - Roaring Moon",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 159,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paradox-rift/pokemon-tcg-paradox-rift-booster-pack/",
+            "title": "Pokémon TCG: Paradox Rift Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 3299,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paradox-rift/pokemon-tcg-paradox-rift-booster-box/",
+            "title": "Pokémon TCG: Paradox Rift Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -505,7 +1737,16 @@
         "tcgkarty": {},
         "pokemoncards": {},
         "mewtwo": {},
-        "alola": {}
+        "alola": {
+          "booster": {
+            "price": 25,
+            "status": "out_of_stock",
+            "url": "https://www.alola.cz/par-164-182-future-booster-energy-capsule-paradox-rift--iron-valiant-ex-box-/",
+            "title": "PAR 164/182 Future Booster Energy Capsule - Paradox Rift (Iron Valiant ex Box)",
+            "source_name": "Alola",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        }
       }
     },
     {
@@ -538,8 +1779,58 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 99,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/scarlet-violet-obsidian-flames-booster--10-karet-/",
+            "title": "Pokémon Scarlet & Violet - Obsidian Flames Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 3999,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/obsidian-flames-booster-box/",
+            "title": "Pokémon TCG: SV03 Obsidian Flames - Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 6499,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/obsidian-flames-elite-trainer-box--etb/",
+            "title": "Pokémon Obsidian Flames Elite Trainer Box (ETB)",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 249,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/obsidian-flames/pokemon-tcg-obsidian-flames-booster-pack/",
+            "title": "Pokémon TCG: Obsidian Flames Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 3699,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/obsidian-flames/pokemon-tcg-obsidian-flames-elite-trainer-box/",
+            "title": "Pokémon TCG: Obsidian Flames Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 2999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/obsidian-flames/pokemon-tcg-obsidian-flames-booster-box/",
+            "title": "Pokémon TCG: Obsidian Flames Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -561,8 +1852,42 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 129,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/paldea-evolved-booster/",
+            "title": "Pokémon TCG: Scarlet & Violet Paldea Evolved - Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 5499,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--scarlet-violet-paldea-evolved-half-booster-box/",
+            "title": "Pokémon TCG: Scarlet & Violet Paldea Evolved Half Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 1199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paldea-evolved/pokemon-tcg-paldea-evolved-elite-trainer-box/",
+            "title": "Pokémon TCG: Paldea Evolved Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 95,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/paldea-evolved/pokemon-tcg-paldea-evolved-booster-pack/",
+            "title": "Pokémon TCG: Paldea Evolved Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -607,8 +1932,34 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 115,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--crown-zenith-booster/",
+            "title": "Pokemon TCG: Crown Zenith - Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1289,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/crown-zenith-etb/",
+            "title": "Pokémon TCG: Crown Zenith - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 229,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/crown-zenith/pokemon-tcg-crown-zenith-booster-pack/",
+            "title": "Pokémon TCG: Crown Zenith Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -630,8 +1981,42 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "box": {
+            "price": 4099,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/silver-tempest-booster-box/",
+            "title": "Pokémon TCG Sword & Shield Silver Tempest Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 95,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/silver-tempest-booster/",
+            "title": "Pokémon TCG: SWSH12 Silver Tempest - Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1299,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-sword-and-shield-silver-tempest-elite-trainer-box/",
+            "title": "Pokémon TCG Sword and Shield Silver Tempest Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 95,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/pokemon-tcg-silver-tempest-booster-pack/",
+            "title": "Pokémon TCG: Silver Tempest Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -652,9 +2037,60 @@
       "offers": {
         "vesely-drak": {},
         "fyft": {},
-        "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "gengar": {
+          "booster": {
+            "price": 89,
+            "status": "out_of_stock",
+            "url": "https://www.gengar.cz/p/pokemon-sword-shield-lost-origin-booster-hero-hero-deal",
+            "title": "Pokémon Sword & Shield - Lost Origin Booster (Hero Hero deal)",
+            "source_name": "Gengar",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "cardstore": {
+          "etb": {
+            "price": 1599,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/elite-trainer-box-lost-origin/",
+            "title": "Pokémon TCG Elite Trainer Box - Lost Origin",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 129,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-lost-origin-booster-tcg/",
+            "title": "Pokémon TCG: Sword & Shield Lost Origin - Booster balíček",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 14999,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-sword-and-shield-lost-origin-booster-box/",
+            "title": "Pokémon Sword and Shield - Lost Origin Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 2499,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/lost-origin/pokemon-tcg-lost-origin-elite-trainer-box/",
+            "title": "Pokémon TCG: Lost Origin Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 189,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/lost-origin/pokemon-tcg-lost-origin-booster-pack/",
+            "title": "Pokémon TCG: Lost Origin Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -676,8 +2112,34 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 89,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-go-booster/",
+            "title": "Pokémon GO Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 3999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-go/pokemon-tcg-pokemon-go-elite-trainer-box/",
+            "title": "Pokémon TCG: Pokémon GO Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/pokemon-go-booster-pack/",
+            "title": "Pokémon TCG: Pokémon GO Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -699,8 +2161,42 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 95,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-sword-and-shield-astral-radiance-booster/",
+            "title": "Pokémon Sword and Shield - Astral Radiance Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 9799,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-sword-shield-astral-radiance-booster-box/",
+            "title": "Pokémon - Sword & Shield Astral Radiance Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 139,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/astral-radiance-booster-pack/",
+            "title": "Pokémon TCG: Astral Radiance Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 3699,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/astral-radiance/pokemon-tcg-astral-radiance-elite-trainer-box/",
+            "title": "Pokémon TCG: Astral Radiance Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -722,8 +2218,42 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "box": {
+            "price": 3999,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-brilliant-stars-booster-box--2--jakost/",
+            "title": "Pokémon Brilliant Stars Booster Box (2. jakost)",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1499,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--brilliant-stars-elite-trainer-box/",
+            "title": "Pokémon TCG: Brilliant Stars - Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 159,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/brilliant-stars/pokemon-tcg-brilliant-stars-booster-pack/",
+            "title": "Pokémon TCG: Brilliant Stars Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 4499,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/brilliant-stars/pokemon-tcg-brilliant-stars-elite-trainer-box/",
+            "title": "Pokémon TCG: Brilliant Stars Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -745,8 +2275,50 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "box": {
+            "price": 2199,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--fusion-strike-half-booster-box--18-boosteru/",
+            "title": "Pokémon TCG: Fusion Strike Half Booster Box (18 boosterů)",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 99,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-sword-and-shield-fusion-strike-booster/",
+            "title": "Pokémon Sword and Shield - Fusion Strike Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1149,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/sword-shield-fusion-strike-elite-trainer-box/",
+            "title": "Sword & Shield Fusion Strike Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 4499,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/fusion-strike/pokemon-tcg-fusion-strike-elite-trainer-box/",
+            "title": "Pokémon TCG: Fusion Strike Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 269,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/fusion-strike/pokemon-tcg-fusion-strike-booster-pack/",
+            "title": "Pokémon TCG: Fusion Strike Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -768,8 +2340,42 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 349,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-celebrations-booster/",
+            "title": "Pokémon TCG Celebrations Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 3699,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/tcg-pokemon-celebrations-elite-trainer-box/",
+            "title": "TCG Pokémon Celebrations Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 13999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/celebrations-elite-trainer-box/",
+            "title": "Pokémon TCG: Celebrations Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 1199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/celebrations-booster-pack/",
+            "title": "Pokémon TCG: Celebrations Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -791,8 +2397,34 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "box": {
+            "price": 4999,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg-evolving-skies-half-booster-box/",
+            "title": "Pokémon TCG Evolving Skies Half Booster Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 599,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/sword-shield-evolving-skies-booster/",
+            "title": "Sword & Shield - Evolving Skies Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 749,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/evolving-skies/pokemon-tcg-evolving-skies-booster-pack/",
+            "title": "Pokémon TCG: Evolving Skies Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -814,8 +2446,42 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "booster": {
+            "price": 119,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--sword-shield-chilling-reign-booster/",
+            "title": "Pokémon TCG: Sword & Shield Chilling Reign Booster",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 899,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--sword-shield-chilling-reign-shadow-rider-calyrex-elite-trainer-box/",
+            "title": "Pokémon TCG: Sword & Shield - Chilling Reign Shadow Rider Calyrex Elite Trainer Box",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 329,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/chilling-reign/pokemon-tcg-chilling-reign-booster-pack/",
+            "title": "Pokémon TCG: Chilling Reign Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 1199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/chilling-reign-etb-shadow-rider/",
+            "title": "Pokemon TCG: Chilling Reign Elite Trainer Box Shadow Rider Calyrex",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -838,7 +2504,24 @@
         "fyft": {},
         "gengar": {},
         "cardstore": {},
-        "pokemall": {},
+        "pokemall": {
+          "etb": {
+            "price": 3999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/battle-styles/pokemon-tcg-battle-styles-elite-trainer-box-rapid-strike/",
+            "title": "Pokémon TCG: Battle Styles Elite Trainer Box Rapid Strike",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 249,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/pokemon-tcg-battle-styles-booster-pack/",
+            "title": "Pokémon TCG: Battle Styles Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -860,8 +2543,34 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "etb": {
+            "price": 1499,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-tcg--sword-shield-shining-fates-elite-trainer-box--2--jakost-/",
+            "title": "Pokémon TCG: Sword & Shield - Shining Fates Elite Trainer Box (2. jakost)",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "booster": {
+            "price": 439,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/shining-fates/pokemon-tcg-shining-fates-booster-pack/",
+            "title": "Pokémon TCG: Shining Fates Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "etb": {
+            "price": 4699,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/shining-fates/pokemon-tcg-shining-fates-elite-trainer-box/",
+            "title": "Pokémon TCG: Shining Fates Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -884,7 +2593,24 @@
         "fyft": {},
         "gengar": {},
         "cardstore": {},
-        "pokemall": {},
+        "pokemall": {
+          "etb": {
+            "price": 1999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/vivid-voltage/pokemon-tcg-vivid-voltage-elite-trainer-box/",
+            "title": "Pokémon TCG: Vivid Voltage Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 249,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/vivid-voltage/pokemon-tcg-vivid-voltage-booster-pack/",
+            "title": "Pokémon TCG: Vivid Voltage Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -907,7 +2633,16 @@
         "fyft": {},
         "gengar": {},
         "cardstore": {},
-        "pokemall": {},
+        "pokemall": {
+          "etb": {
+            "price": 4999,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/champions-path-elite-trainer-box/",
+            "title": "Pokémon TCG: Champions Path Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -929,8 +2664,42 @@
         "vesely-drak": {},
         "fyft": {},
         "gengar": {},
-        "cardstore": {},
-        "pokemall": {},
+        "cardstore": {
+          "etb": {
+            "price": 950,
+            "status": "out_of_stock",
+            "url": "https://www.cardstore.cz/pokemon-sword-and-shield-darkness-ablaze-elite-trainer-box-2-jakost/",
+            "title": "Pokémon Sword and Shield - Darkness Ablaze Elite Trainer Box (2. jakost)",
+            "source_name": "Cardstore",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
+        "pokemall": {
+          "etb": {
+            "price": 1099,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/darkness-ablaze-elite-trainer-box/",
+            "title": "Pokémon TCG: Darkness Ablaze Elite Trainer Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "box": {
+            "price": 2199,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/darkness-ablaze/pokemon-tcg-darkness-ablaze-half-booster-box/",
+            "title": "Pokémon TCG: Darkness Ablaze Half Booster Box",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          },
+          "booster": {
+            "price": 249,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/darkness-ablaze-booster-pack/",
+            "title": "Pokémon TCG: Darkness Ablaze Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
@@ -953,7 +2722,16 @@
         "fyft": {},
         "gengar": {},
         "cardstore": {},
-        "pokemall": {},
+        "pokemall": {
+          "booster": {
+            "price": 149,
+            "status": "out_of_stock",
+            "url": "https://www.pokemall.cz/pokemon-tcg/rebel-clash-booster-pack/",
+            "title": "Pokémon TCG: Rebel Clash Booster Pack",
+            "source_name": "Pokemall",
+            "last_checked": "20. 07. 2026 16:09"
+          }
+        },
         "pandastic": {},
         "pokemon4u": {},
         "smarty": {},
