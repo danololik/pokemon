@@ -1,6 +1,104 @@
-const PRODUCT_ORDER=[["booster","BOOSTER"],["bundle","BUNDLE"],["box","BOX"],["etb","ETB"]];
-async function loadData(){const r=await fetch(`data/products.json?v=${Date.now()}`);if(!r.ok)throw new Error("Nepodařilo se načíst data.");return r.json()}
-function formatPrice(p){return p==null?"---":new Intl.NumberFormat("cs-CZ").format(p)+" Kč"}
-function productRow(product,label){const row=document.createElement("div");const status=product?.status??"unknown";row.className=`product-row ${status}`;const l=document.createElement("span");l.className="product-label";l.textContent=label;let p;if(product?.url&&status!=="unknown"){p=document.createElement("a");p.href=product.url;p.target="_blank";p.rel="noopener noreferrer";p.title=product.last_checked?`Poslední kontrola: ${product.last_checked}`:"Otevřít produkt"}else{p=document.createElement("span")}p.className="product-price";p.textContent=formatPrice(product?.price);row.append(l,p);return row}
-function render(data){document.getElementById("updatedAt").textContent=`Poslední aktualizace: ${data.updated_at}`;const hr=document.createElement("tr");const eh=document.createElement("th");eh.textContent="Edice";hr.appendChild(eh);for(const shop of data.shops){const th=document.createElement("th");th.textContent=shop.name;hr.appendChild(th)}document.getElementById("tableHead").appendChild(hr);for(const edition of data.editions){const tr=document.createElement("tr");const ec=document.createElement("th");const n=document.createElement("span");n.className="edition-name";n.textContent=edition.name;const d=document.createElement("span");d.className="release-date";d.textContent=edition.release_date?`Vydání: ${edition.release_date}`:"Datum vydání neuvedeno";ec.append(n,d);tr.appendChild(ec);for(const shop of data.shops){const td=document.createElement("td");const products=edition.offers?.[shop.id]??{};for(const [key,label] of PRODUCT_ORDER)td.appendChild(productRow(products[key],label));tr.appendChild(td)}document.getElementById("tableBody").appendChild(tr)}}
-loadData().then(render).catch(e=>{document.getElementById("updatedAt").textContent=e.message;console.error(e)});
+const PRODUCT_ORDER = [
+  ["booster", "BOOSTER"],
+  ["bundle", "BUNDLE"],
+  ["box", "BOX"],
+  ["etb", "ETB"]
+];
+
+async function loadData() {
+  const response = await fetch(`data/products.json?v=${Date.now()}`);
+  if (!response.ok) throw new Error("Nepodařilo se načíst data.");
+  return response.json();
+}
+
+function formatPrice(price) {
+  return price == null ? "---" : new Intl.NumberFormat("cs-CZ").format(price) + " Kč";
+}
+
+function productRow(product, label) {
+  const row = document.createElement("div");
+  const status = product?.status ?? "unknown";
+  row.className = `product-row ${status}`;
+
+  const labelEl = document.createElement("span");
+  labelEl.className = "product-label";
+  labelEl.textContent = label;
+
+  let priceEl;
+  if (product?.url && status !== "unknown") {
+    priceEl = document.createElement("a");
+    priceEl.href = product.url;
+    priceEl.target = "_blank";
+    priceEl.rel = "noopener noreferrer";
+    priceEl.title = [
+      "Otevřít přesnou stránku produktu",
+      product.last_checked ? `Poslední kontrola: ${product.last_checked}` : "",
+      product.source_name ? `Zdroj: ${product.source_name}` : ""
+    ].filter(Boolean).join("\n");
+  } else {
+    priceEl = document.createElement("span");
+  }
+
+  priceEl.className = "product-price";
+  priceEl.textContent = formatPrice(product?.price);
+  row.append(labelEl, priceEl);
+  return row;
+}
+
+function render(data) {
+  document.getElementById("updatedAt").textContent =
+    `Poslední aktualizace: ${data.updated_at}`;
+
+  const head = document.getElementById("tableHead");
+  const body = document.getElementById("tableBody");
+  head.innerHTML = "";
+  body.innerHTML = "";
+
+  const headerRow = document.createElement("tr");
+  const editionHeader = document.createElement("th");
+  editionHeader.textContent = "Edice";
+  headerRow.appendChild(editionHeader);
+
+  for (const shop of data.shops) {
+    const th = document.createElement("th");
+    th.textContent = shop.name;
+    headerRow.appendChild(th);
+  }
+  head.appendChild(headerRow);
+
+  for (const edition of data.editions) {
+    const tr = document.createElement("tr");
+    const editionCell = document.createElement("th");
+
+    const name = document.createElement("span");
+    name.className = "edition-name";
+    name.textContent = edition.name;
+
+    const date = document.createElement("span");
+    date.className = "release-date";
+    date.textContent = edition.release_date
+      ? `Vydání: ${edition.release_date}`
+      : "Datum vydání neuvedeno";
+
+    editionCell.append(name, date);
+    tr.appendChild(editionCell);
+
+    for (const shop of data.shops) {
+      const td = document.createElement("td");
+      const products = edition.offers?.[shop.id] ?? {};
+
+      for (const [key, label] of PRODUCT_ORDER) {
+        td.appendChild(productRow(products[key], label));
+      }
+      tr.appendChild(td);
+    }
+    body.appendChild(tr);
+  }
+}
+
+loadData()
+  .then(render)
+  .catch(error => {
+    document.getElementById("updatedAt").textContent = error.message;
+    console.error(error);
+  });
